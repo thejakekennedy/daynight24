@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayNight24 | Your Installation Experts in Edmonton</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Day<span class="logo-highlight">Night</span>24</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <div class="dropdown">
+                    <a href="services.html">Our Services <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="services.html#handyman">Handyman Services</a>
+                        <a href="services.html#appliances">Appliance Installation</a>
+                        <a href="services.html#tv">TV Wall Mount</a>
+                        <a href="services.html#cleaning">Cleaning & Carpet</a>
+                        <a href="services.html#moving">Moving Services</a>
+                    </div>
+                </div>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header dark-section">
+            <div class="container text-center reveal">
+                <h1>Contact Us</h1>
+                <p>Ready to upgrade your home? Get in touch for a free quote today.</p>
+            </div>
+        </section>
+
+        <section class="contact-section reveal light-section">
+            <div class="container flex-row">
+                <div class="contact-info dark-card">
+                    <h2>Get In Touch</h2>
+                    <div class="accent-line"></div>
+                    <p>We are available 24/7 for emergency appliance setups and urgent handyman needs in the Edmonton region.</p>
+                    
+                    <div class="info-block mt-4">
+                        <i class="fas fa-phone-alt accent-text"></i>
+                        <div>
+                            <h4>Call Us Directly</h4>
+                            <p>Sukhdeep Brar: <strong>437-928-7907</strong></p>
+                            <p>Gurdeep Grewal: <strong>780-531-2960</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block mt-2">
+                        <i class="fas fa-envelope accent-text"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>Daynighttwo4@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block mt-2">
+                        <i class="fas fa-map-marked-alt accent-text"></i>
+                        <div>
+                            <h4>Service Areas</h4>
+                            <p>Edmonton, Spruce Grove, St. Albert, Fort Saskatchewan, Leduc & Nearby Areas.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="appliance">Appliance Installation</option>
+                                <option value="tv">TV Wall Mount</option>
+                                <option value="handyman">General Handyman</option>
+                                <option value="cleaning">Cleaning / Carpet</option>
+                                <option value="moving">Moving Services</option>
+                                <option value="other">Other / Multiple</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message Details</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Describe what you need help with..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Submit Request <i class="fas fa-paper-plane"></i></button>
+                        <div id="formStatus" class="mt-2 text-center" style="display:none; color: var(--accent-color); font-weight:bold;"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer reveal">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>DayNight24</h3>
+                <p>Your trusted installation and setup crew in Edmonton and surrounding areas. We handle the heavy lifting and technical work so you don't have to.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services & Pricing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Handyman Services</li>
+                    <li>Appliance Installation</li>
+                    <li>TV Wall Mount</li>
+                    <li>Cleaning Services</li>
+                    <li>Moving Services</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone-alt"></i> +1 780-531-2960</p>
+                <p><i class="fas fa-envelope"></i> Daynighttwo4@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Edmonton, Spruce Grove, St. Albert, Fort Saskatchewan, Leduc & Nearby Areas</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DayNight24 Services Inc. All Rights Reserved. Designed for Edmonton.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

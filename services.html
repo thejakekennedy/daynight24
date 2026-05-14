@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayNight24 | Your Installation Experts in Edmonton</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Day<span class="logo-highlight">Night</span>24</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <div class="dropdown">
+                    <a href="services.html">Our Services <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="services.html#handyman">Handyman Services</a>
+                        <a href="services.html#appliances">Appliance Installation</a>
+                        <a href="services.html#tv">TV Wall Mount</a>
+                        <a href="services.html#cleaning">Cleaning & Carpet</a>
+                        <a href="services.html#moving">Moving Services</a>
+                    </div>
+                </div>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header dark-section">
+            <div class="container text-center reveal">
+                <h1>Our Services & Pricing</h1>
+                <p>Transparent, competitive rates for premium Edmonton home services.</p>
+            </div>
+        </section>
+
+        <!-- Services Section 1: Installation & Mounting -->
+        <section id="installations" class="service-detail reveal light-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Appliance Installation & TV Mounting</h2>
+                    <div class="accent-line"></div>
+                    <p>Professional installation ensures the longevity of your appliances and the safety of your home. We follow all manufacturer specifications strictly.</p>
+                </div>
+                <div class="pricing-table-container">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Service Description</th>
+                                <th>Estimated Price (CAD) *</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr id="appliances">
+                                <td>Standard Dishwasher Installation</td>
+                                <td>$149 - $199</td>
+                                <td>Includes removal of old unit, connection to existing water/drain lines, and testing.</td>
+                            </tr>
+                            <tr>
+                                <td>Over-the-Range Microwave</td>
+                                <td>$129 - $179</td>
+                                <td>Secure mounting, venting connection, and power testing.</td>
+                            </tr>
+                            <tr>
+                                <td>Washer & Dryer Set Setup</td>
+                                <td>$119 - $159</td>
+                                <td>Leveling, vent hose attachment, water line connection (excludes gas lines).</td>
+                            </tr>
+                            <tr id="tv">
+                                <td>TV Wall Mount (Up to 55")</td>
+                                <td>$89 - $129</td>
+                                <td>Mounting bracket not included. Wire concealment available as an add-on.</td>
+                            </tr>
+                            <tr>
+                                <td>TV Wall Mount (56" to 85"+)</td>
+                                <td>$129 - $189</td>
+                                <td>Heavy-duty anchoring. Perfect leveling guaranteed.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="price-disclaimer">* Prices are estimates based on standard Edmonton industry rates (referencing platforms like Gurufix) and may vary based on site complexity.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section 2: Handyman & Moving -->
+        <section id="handyman" class="service-detail reveal dark-section pattern-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Handyman & Moving Services</h2>
+                    <div class="accent-line"></div>
+                    <p>From patching a hole in the drywall to relocating your entire apartment, we have the muscle and the finesse required.</p>
+                </div>
+                <div class="pricing-table-container">
+                    <table class="pricing-table dark-table">
+                        <thead>
+                            <tr>
+                                <th>Service Description</th>
+                                <th>Estimated Price (CAD) *</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>General Handyman Labor</td>
+                                <td>$65 - $85 / hour</td>
+                                <td>2-hour minimum. Covers furniture assembly, minor repairs, picture hanging, etc.</td>
+                            </tr>
+                            <tr>
+                                <td>Furniture Assembly (IKEA, etc.)</td>
+                                <td>Flat Rate available</td>
+                                <td>Based on item complexity. Send us the item link for a precise quote.</td>
+                            </tr>
+                            <tr id="moving">
+                                <td>Local Moving (2 Movers + Truck)</td>
+                                <td>$110 - $140 / hour</td>
+                                <td>Includes loading, transport within Edmonton area, and unloading. 3-hour minimum.</td>
+                            </tr>
+                            <tr>
+                                <td>Junk Removal / Haul Away</td>
+                                <td>$99 - $299</td>
+                                <td>Price depends on volume and dump fees. Great for post-renovation cleanup.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section 3: Cleaning -->
+        <section id="cleaning" class="service-detail reveal light-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Deep Cleaning & Carpet Cleaning</h2>
+                    <div class="accent-line"></div>
+                    <p>Breathe new life into your space. Perfect for move-out deposits or spring refreshing.</p>
+                </div>
+                <div class="pricing-table-container">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Service Description</th>
+                                <th>Estimated Price (CAD) *</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Move-In / Move-Out Cleaning</td>
+                                <td>$250 - $450</td>
+                                <td>Deep clean of all rooms, inside cabinets, fridge, and oven. Price varies by sq ft.</td>
+                            </tr>
+                            <tr>
+                                <td>Carpet Steam Cleaning (3 Rooms)</td>
+                                <td>$120 - $160</td>
+                                <td>Professional hot water extraction to remove deep stains and allergens.</td>
+                            </tr>
+                            <tr>
+                                <td>Whole House Carpet Cleaning</td>
+                                <td>$199 - $299</td>
+                                <td>Up to 2000 sq ft. Includes hallways and stairs.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer reveal">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>DayNight24</h3>
+                <p>Your trusted installation and setup crew in Edmonton and surrounding areas. We handle the heavy lifting and technical work so you don't have to.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services & Pricing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Handyman Services</li>
+                    <li>Appliance Installation</li>
+                    <li>TV Wall Mount</li>
+                    <li>Cleaning Services</li>
+                    <li>Moving Services</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone-alt"></i> +1 780-531-2960</p>
+                <p><i class="fas fa-envelope"></i> Daynighttwo4@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Edmonton, Spruce Grove, St. Albert, Fort Saskatchewan, Leduc & Nearby Areas</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DayNight24 Services Inc. All Rights Reserved. Designed for Edmonton.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
